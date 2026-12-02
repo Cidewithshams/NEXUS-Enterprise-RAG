@@ -1,5 +1,6 @@
+from pathlib import Path
 
-import os
+code = r'''import os
 import json
 import faiss
 import streamlit as st
@@ -24,23 +25,6 @@ st.set_page_config(
 # ==========================================
 
 st.markdown("""
-/* Chat input visibility fix */
-[data-testid="stChatInput"] textarea {
-    color: #111827 !important;
-    background-color: #ffffff !important;
-    caret-color: #111827 !important;
-    font-size: 16px !important;
-}
-
-[data-testid="stChatInput"] textarea::placeholder {
-    color: #64748b !important;
-    opacity: 1 !important;
-}
-
-/* Chat message visibility */
-[data-testid="stChatMessage"] {
-    color: #f1f5f9 !important;
-}
 <style>
 .stApp {
     background: #0b1020;
@@ -63,6 +47,24 @@ st.markdown("""
     padding: 20px;
     border-radius: 12px;
     border: 1px solid #293958;
+}
+
+/* Chat input visibility fix */
+[data-testid="stChatInput"] textarea {
+    color: #111827 !important;
+    background-color: #ffffff !important;
+    caret-color: #111827 !important;
+    font-size: 16px !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #64748b !important;
+    opacity: 1 !important;
+}
+
+/* Chat message visibility */
+[data-testid="stChatMessage"] {
+    color: #f1f5f9 !important;
 }
 </style>
 """, unsafe_allow_html=True)
@@ -366,3 +368,9 @@ if question:
 
                     except Exception as error:
                         st.error(f"Something went wrong: {error}")
+'''
+
+path = Path("/mnt/data/app.py")
+path.write_text(code, encoding="utf-8")
+print("Created app.py with the CSS inserted inside the <style> block.")
+print("Total lines:", len(code.splitlines()))
