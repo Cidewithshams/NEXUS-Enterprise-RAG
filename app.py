@@ -162,7 +162,30 @@ st.markdown("""
         transform: scale(1);
     }
 }
+/* Fix NEXUS AI response table visibility */
+.stMarkdown table {
+    width: 100% !important;
+    color: #f8fafc !important;
+    background-color: #111827 !important;
+    border-collapse: collapse !important;
+}
 
+.stMarkdown table th,
+.stMarkdown table td {
+    color: #f8fafc !important;
+    background-color: #111827 !important;
+    border: 1px solid #64748b !important;
+    padding: 12px !important;
+}
+
+.stMarkdown table th {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+.stMarkdown table a {
+    color: #60a5fa !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
