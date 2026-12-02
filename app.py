@@ -55,8 +55,7 @@ st.markdown("""
 # ==========================================
 
 BASE_DIR = Path(__file__).parent
-DATA_DIR = BASE_DIR / "NEXUS_RAG_INDEX"
-
+DATA_DIR = BASE_DIR
 INDEX_PATH = DATA_DIR / "index.faiss"
 CHUNKS_PATH = DATA_DIR / "chunks.jsonl"
 CONFIG_PATH = DATA_DIR / "config.json"
