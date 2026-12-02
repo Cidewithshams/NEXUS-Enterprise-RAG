@@ -113,6 +113,56 @@ st.markdown("""
     border-radius: 10px;
 }
 
+/* NEXUS Welcome Animation */
+
+.welcome-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 0;
+}
+
+.welcome-circle {
+    width: 260px;
+    height: 260px;
+    border: 3px solid #8b9cff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle, #202d50, #0b1020);
+    box-shadow: 0 0 25px #667eea,
+                inset 0 0 25px #667eea;
+    animation: nexusWelcome 2.5s ease-in-out forwards;
+}
+
+.welcome-text {
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px #8b9cff;
+}
+
+@keyframes nexusWelcome {
+    0% {
+        opacity: 0;
+        transform: scale(0.2) rotate(-90deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.1) rotate(0deg);
+    }
+    75% {
+        transform: scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
 </style>
 """, unsafe_allow_html=True)
 
