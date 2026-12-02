@@ -186,6 +186,65 @@ st.markdown("""
 .stMarkdown table a {
     color: #60a5fa !important;
 }
+.nexus-welcome {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    background: radial-gradient(circle, #102b50, #020611 75%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: nexusExit 4s ease forwards;
+    pointer-events: none;
+}
+
+.nexus-globe {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    background: #06152c;
+    box-shadow: 0 0 35px #168bff, 0 0 90px #0875d1;
+}
+
+.nexus-globe::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg");
+    background-size: 520px 260px;
+    background-repeat: repeat-x;
+    animation: nexusRotate 12s linear infinite;
+}
+
+.nexus-globe::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, transparent 20%, rgba(0,0,0,.12) 55%, rgba(0,0,0,.85) 100%);
+    box-shadow: inset -20px -5px 35px #000;
+}
+
+.nexus-welcome h1 {
+    color: white;
+    font-size: 30px;
+    letter-spacing: 5px;
+    text-shadow: 0 0 20px #168bff;
+    margin-top: 35px;
+}
+
+@keyframes nexusRotate {
+    from { background-position: 0 0; }
+    to { background-position: -520px 0; }
+}
+
+@keyframes nexusExit {
+    0%, 75% { opacity: 1; visibility: visible; }
+    100% { opacity: 0; visibility: hidden; }
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -378,21 +437,15 @@ Give a clear answer based on the context.
 # ==========================================
 # WELCOME ANIMATION
 # ==========================================
-
 if "welcome_shown" not in st.session_state:
-
     st.markdown("""
-    <div class="welcome-screen">
-        <div class="welcome-circle">
-            <div class="welcome-text">
-                WELCOME<br>TO NEXUS
-            </div>
-        </div>
+    <div class="nexus-welcome">
+        <div class="nexus-globe"></div>
+        <h1>WELCOME TO NEXUS</h1>
     </div>
     """, unsafe_allow_html=True)
 
     st.session_state.welcome_shown = True
-
 # HEADER
 # ==========================================
 
