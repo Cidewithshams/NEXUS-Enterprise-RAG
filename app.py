@@ -301,6 +301,25 @@ Give a clear answer based on the context.
 
 
 # ==========================================
+
+# ==========================================
+# WELCOME ANIMATION
+# ==========================================
+
+if "welcome_shown" not in st.session_state:
+
+    st.markdown("""
+    <div class="welcome-screen">
+        <div class="welcome-circle">
+            <div class="welcome-text">
+                WELCOME<br>TO NEXUS
+            </div>
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
+
+    st.session_state.welcome_shown = True
+
 # HEADER
 # ==========================================
 
