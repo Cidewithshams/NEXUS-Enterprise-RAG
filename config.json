@@ -1,0 +1,5 @@
+{
+    "model_name": "intfloat/multilingual-e5-small",
+    "embedding_dimension": 384,
+    "total_vectors": 42
+}
