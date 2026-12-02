@@ -24,6 +24,23 @@ st.set_page_config(
 # ==========================================
 
 st.markdown("""
+/* Chat input visibility fix */
+[data-testid="stChatInput"] textarea {
+    color: #111827 !important;
+    background-color: #ffffff !important;
+    caret-color: #111827 !important;
+    font-size: 16px !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #64748b !important;
+    opacity: 1 !important;
+}
+
+/* Chat message visibility */
+[data-testid="stChatMessage"] {
+    color: #f1f5f9 !important;
+}
 <style>
 .stApp {
     background: #0b1020;
