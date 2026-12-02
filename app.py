@@ -369,8 +369,3 @@ if question:
                     except Exception as error:
                         st.error(f"Something went wrong: {error}")
 '''
-
-path = Path("/mnt/data/app.py")
-path.write_text(code, encoding="utf-8")
-print("Created app.py with the CSS inserted inside the <style> block.")
-print("Total lines:", len(code.splitlines()))
