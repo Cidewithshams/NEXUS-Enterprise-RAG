@@ -66,7 +66,7 @@ st.markdown("""
 ">
 NEXUS SERVICE
 </h1>
-<p style="text-align:center; color:#aab6cc; letter-spacing:5px; font-size:18px;">WELCOME TO NEXUS EARTH ANIMATION</p>
+<p style="text-align:center; color:#aab6cc; letter-spacing:5px; font-size:18px;">WELCOME TO NEXUS </p>
 """, unsafe_allow_html=True)
 # ==========================================
 # LOADERS
