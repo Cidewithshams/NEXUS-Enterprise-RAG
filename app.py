@@ -50,17 +50,24 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # ==========================================
-# WELCOME - WILL AUTO HIDE AFTER 5 SEC
+# ==========================================
+# WELCOME - FIXED (NO EARTH ANIMATION)
 # ==========================================
 st.markdown("""
-<div class="nexus-wrapper">
-    <div class="nexus-globe">
-        <h1 style="position:absolute; z-index:5; color:white; font-size:22px; letter-spacing:3px; text-shadow:0 0 15px #168bff; margin:0;">NEXUS</h1>
-    </div>
-    <p class="welcome-text">WELCOME TO NEXUS EARTH ANIMATION</p>
-</div>
+<h1 style="
+    text-align:center; 
+    font-size:70px; 
+    font-weight:900; 
+    color:white; 
+    letter-spacing:10px; 
+    margin-top:100px; 
+    margin-bottom:10px;
+    text-shadow: 0 0 25px #168bff;
+">
+NEXUS SERVICE
+</h1>
+<p style="text-align:center; color:#aab6cc; letter-spacing:5px; font-size:18px;">WELCOME TO NEXUS EARTH ANIMATION</p>
 """, unsafe_allow_html=True)
-
 # ==========================================
 # LOADERS
 # ==========================================
