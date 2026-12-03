@@ -437,15 +437,24 @@ Give a clear answer based on the context.
 # ==========================================
 # WELCOME ANIMATION
 # ==========================================
+
 if "welcome_shown" not in st.session_state:
     st.markdown("""
     <div class="nexus-welcome">
-        <div class="nexus-globe"></div>
-        <h1>WELCOME TO NEXUS</h1>
+        <div class="nexus-welcome-content">
+
+            <div class="nexus-globe"></div>
+
+            <h1>WELCOME TO NEXUS</h1>
+
+            <p>ENTERPRISE INTELLIGENCE SYSTEM</p>
+
+        </div>
     </div>
     """, unsafe_allow_html=True)
 
     st.session_state.welcome_shown = True
+
 # HEADER
 # ==========================================
 
