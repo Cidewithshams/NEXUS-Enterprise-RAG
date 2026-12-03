@@ -436,17 +436,38 @@ Give a clear answer based on the context.
 
 # ==========================================
 # WELCOME ANIMATION
-if "welcome_shown_v2" not in st.session_state:
+if "welcome_shown_v3" not in st.session_state:
 
     st.markdown("""
     <div class="nexus-welcome">
-        <div class="nexus-globe"></div>
-        <h1>WELCOME TO NEXUS</h1>
-        <p>ENTERPRISE INTELLIGENCE SYSTEM</p>
+
+        <div class="nexus-globe">
+
+            <h1 style="
+                position: absolute;
+                z-index: 5;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: 100%;
+                text-align: center;
+                color: white;
+                font-size: 20px;
+                letter-spacing: 2px;
+                text-shadow: 0 0 15px #168bff;
+                margin: 0;
+            ">
+                NEXUS
+            </h1>
+
+        </div>
+
+        <p>WELCOME TO NEXUS</p>
+
     </div>
     """, unsafe_allow_html=True)
 
-    st.session_state.welcome_shown_v2 = True
+    st.session_state.welcome_shown_v3 = True
 # HEADER
 # ==========================================
 
